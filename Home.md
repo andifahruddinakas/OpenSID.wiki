@@ -1,5 +1,9 @@
 ### Modal
 ```
+<a href="<?= site_url("kelompok/add_anggota/$kel")?>" data-remote="false" data-toggle="modal" data-target="#modalBox" data-title="Tambah Anggota Kelompok" title="Tambah Anggota Kelompok" class="btn btn-social btn-flat btn-success btn-sm visible-xs-block visible-sm-inline-block visible-md-inline-block visible-lg-inline-block"><i class='fa fa-plus'></i> Tambah Anggota Kelompok</a>
+```
+
+```
 <form action="<?= $form_action?>" method="post" id="validasi">
 	<div class='modal-body'>
 		<div class="row">
